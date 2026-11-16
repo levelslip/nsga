@@ -1,0 +1,6 @@
+# Program utama (main.py, nsga2/, test_nsga2.py) hanya menggunakan pustaka standar Python (3.12+).
+# Tidak ada dependensi pihak ketiga yang wajib dipasang.
+
+# Opsional: aktifkan (hapus tanda #) jika ingin menjalankan nsga2_jadwal.ipynb secara lokal:
+# jupyterlab
+# ipykernel
