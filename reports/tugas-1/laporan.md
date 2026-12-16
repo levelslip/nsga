@@ -12,7 +12,7 @@
 
 ## 2. Hasil Akhir dari Program beserta Penjelasannya
 
-Program dijalankan melalui notebook [`nsga2_jadwal.ipynb`](../notebooks/nsga2_jadwal.ipynb) menggunakan Python 3.12 (pustaka standar) pada data [`data/jadwal_kuliah.json`](../data/jadwal_kuliah.json) dengan parameter `pop_size=80`, `generations=300`, `pc=0.9`, `pm=1/12`, dan `seed=42`.
+Program dijalankan melalui notebook [`nsga2_jadwal.ipynb`](../../notebooks/nsga2_jadwal.ipynb) menggunakan Python 3.12.16 (pustaka standar) pada data [`data/jadwal_kuliah.json`](../../data/jadwal_kuliah.json) dengan parameter `pop_size=80`, `generations=300`, `pc=0.9`, `pm=1/12`, dan `seed=42`.
 
 ### Ringkasan Data & Populasi Awal (`nsga2_jadwal.ipynb`)
 
@@ -90,7 +90,7 @@ Pada generasi ke-1 belum ada solusi bebas bentrok (`0/80`), tetapi melalui atura
 
 ## 3. Tahapan dalam Program
 
-Seluruh program disusun berurutan dalam **11 tahap** di notebook [`nsga2_jadwal.ipynb`](../notebooks/nsga2_jadwal.ipynb):
+Seluruh program disusun berurutan dalam **11 tahap** di notebook [`nsga2_jadwal.ipynb`](../../notebooks/nsga2_jadwal.ipynb):
 
 | Tahap di Notebook | Fungsi / Kelas Utama | Peran |
 |---|---|---|
@@ -123,7 +123,7 @@ flowchart TD
 
 ## 4. Bagian dari Program yang Menunjukkan Tahapan di dalam NSGA-II
 
-Cuplikan kode berikut diambil langsung dari sel-sel pada notebook [`nsga2_jadwal.ipynb`](../notebooks/nsga2_jadwal.ipynb):
+Cuplikan kode berikut diambil langsung dari sel-sel pada notebook [`nsga2_jadwal.ipynb`](../../notebooks/nsga2_jadwal.ipynb):
 
 ### a. Inisialisasi Populasi — Tahap 3
 

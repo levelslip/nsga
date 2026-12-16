@@ -1,0 +1,4 @@
+# The scheduling algorithms use only the Python standard library.
+# These packages provide the notebook interface and its Python kernel.
+jupyterlab>=4.0,<5
+ipykernel>=6.29,<7
