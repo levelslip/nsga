@@ -1,19 +1,17 @@
-# NSGA-II: Penjadwalan Kuliah & Alokasi Ruang
+# Penjadwalan Kuliah dengan Algoritma Evolusioner
 
-Implementasi algoritma **NSGA-II** (*Non-dominated Sorting Genetic Algorithm II*) untuk menyusun jadwal mata kuliah dan alokasi ruang dari `data/jadwal_kuliah.json`. Seluruh kode program berada di notebook `notebooks/nsga2_jadwal.ipynb` dan menggunakan pustaka standar Python 3.12+.
+Repositori ini berisi notebook untuk dua tugas optimasi jadwal kuliah dan alokasi ruang. Keduanya memakai data yang sama; tugas kedua menambahkan pendekatan *Memetic Algorithm* pada NSGA-II.
 
-## Tujuan Optimasi
+## Lingkungan
 
-Dua objektif yang diminimalkan secara bersamaan:
+- Python **3.12.16**
+- Dependensi notebook tercantum di [`requirements.txt`](requirements.txt). Algoritma menggunakan pustaka standar Python.
 
-1. **`f1` — Penalti preferensi dosen:** jumlah mata kuliah yang dijadwalkan di luar slot pilihan dosennya.
-2. **`f2` — Kursi ruang terbuang:** total kapasitas ruang dikurangi jumlah mahasiswa.
+Pasang dependensi dengan:
 
-Aturan keras (*hard constraints*):
-
-- Satu ruang tidak boleh digunakan oleh dua mata kuliah pada slot yang sama.
-- Dosen dan kelas mahasiswa tidak boleh berada di dua tempat pada slot yang sama.
-- Kapasitas dan tipe ruang (`teori` / `lab`) harus sesuai.
+```bash
+python3.12 -m pip install -r requirements.txt
+```
 
 ## Struktur Proyek
 
@@ -22,16 +20,17 @@ Aturan keras (*hard constraints*):
 ├── data/
 │   └── jadwal_kuliah.json
 ├── notebooks/
-│   └── nsga2_jadwal.ipynb
+│   ├── nsga2_jadwal.ipynb
 └── reports/
-    ├── hasil_pareto.json
-    ├── laporan.md
-    ├── Laporan NSGA II - Kelompok 1.docx
-    └── Laporan NSGA II - Kelompok 1.pdf
+    └── tugas-1/
+        ├── hasil_pareto.json
+        ├── laporan.md
 ```
 
-## Menjalankan
+Laporan dan hasil tiap tugas dikelompokkan berdasarkan nomor tugas di dalam `reports/`. Notebook tugas kedua membuat `reports/tugas-2/` saat dijalankan.
 
-Buka `notebooks/nsga2_jadwal.ipynb` di JupyterLab atau VS Code, pilih kernel Python 3.12+, lalu jalankan sel dari atas ke bawah. Direktori kerja kernel harus root proyek agar notebook menemukan `data/jadwal_kuliah.json`.
+## Menjalankan Notebook
 
-Hasil Pareto ditulis ke `reports/hasil_pareto.json`.
+Buka salah satu notebook di JupyterLab atau VS Code, pilih kernel Python 3.12, lalu jalankan sel dari atas ke bawah. Jalankan dari root repositori agar notebook dapat membaca `data/jadwal_kuliah.json`.
+
+- **Tugas 1 — NSGA-II:** [`notebooks/nsga2_jadwal.ipynb`](notebooks/nsga2_jadwal.ipynb). Hasil Pareto ditulis ke `reports/tugas-1/hasil_pareto.json`.
