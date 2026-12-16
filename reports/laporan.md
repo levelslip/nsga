@@ -12,7 +12,7 @@
 
 ## 2. Hasil Akhir dari Program beserta Penjelasannya
 
-Program dijalankan melalui notebook [`nsga2_jadwal.ipynb`](file:///Users/leaves/Sandbox/nsga/nsga2_jadwal.ipynb) (dan versi CLI [`main.py`](file:///Users/leaves/Sandbox/nsga/main.py)) menggunakan Python 3.12 (pustaka standar) pada data [`jadwal_kuliah.json`](file:///Users/leaves/Sandbox/nsga/jadwal_kuliah.json) dengan parameter `pop_size=80`, `generations=300`, `pc=0.9`, `pm=1/12`, dan `seed=42`.
+Program dijalankan melalui notebook [`nsga2_jadwal.ipynb`](../notebooks/nsga2_jadwal.ipynb) menggunakan Python 3.12 (pustaka standar) pada data [`data/jadwal_kuliah.json`](../data/jadwal_kuliah.json) dengan parameter `pop_size=80`, `generations=300`, `pc=0.9`, `pm=1/12`, dan `seed=42`.
 
 ### Ringkasan Data & Populasi Awal (`nsga2_jadwal.ipynb`)
 
@@ -70,12 +70,12 @@ Pada generasi ke-1 belum ada solusi bebas bentrok (`0/80`), tetapi melalui atura
 | Kamis 08.00-10.00 | Matematika Diskrit (Citra, TI-1A) [✗] | - | - | - |
 | Kamis 10.00-12.00 | Statistika (Citra, TI-2A) [✗] | - | - | - |
 
-*(Seluruh 4 solusi lengkap tersimpan di [`hasil_pareto.json`](file:///Users/leaves/Sandbox/nsga/hasil_pareto.json).)*
+*(Seluruh 4 solusi lengkap tersimpan di [`hasil_pareto.json`](hasil_pareto.json).)*
 
 ### Penjelasan Hasil
 
 1. **Mengapa kedua tujuan saling bertentangan (*trade-off*)?**
-   - Seluruh 7 dosen pada `jadwal_kuliah.json` memilih preferensi slot `0–3` (Senin dan Selasa).
+   - Seluruh 7 dosen pada `data/jadwal_kuliah.json` memilih preferensi slot `0–3` (Senin dan Selasa).
    - Terdapat **8 mata kuliah teori**, sementara ruang teori hanya 2: **Ruang 101** (kapasitas 40) dan **Aula** (kapasitas 80).
    - Ruang 101 hanya mampu menampung 4 kuliah teori selama Senin–Selasa (4 slot). Jika lebih banyak kuliah teori ingin masuk Senin–Selasa agar penalti `f1` kecil, kuliah tersebut harus dialokasikan ke **Aula** (kapasitas 80), yang menambah **40 kursi terbuang** per mata kuliah (`80 - 40 = +40`).
    - Sebaliknya, jika Aula dihindari sepenuhnya agar kursi terbuang minimum, 4 kuliah teori sisanya harus dipindah ke Rabu–Kamis di Ruang 101, sehingga penalti preferensi `f1` naik menjadi `4`.
@@ -90,12 +90,12 @@ Pada generasi ke-1 belum ada solusi bebas bentrok (`0/80`), tetapi melalui atura
 
 ## 3. Tahapan dalam Program
 
-Pada [`nsga2_jadwal.ipynb`](file:///Users/leaves/Sandbox/nsga/nsga2_jadwal.ipynb), program disusun berurutan dalam **11 tahap** (juga tersedia dalam bentuk modul terpisah di paket `nsga2/` dan [`main.py`](file:///Users/leaves/Sandbox/nsga/main.py)):
+Seluruh program disusun berurutan dalam **11 tahap** di notebook [`nsga2_jadwal.ipynb`](../notebooks/nsga2_jadwal.ipynb):
 
 | Tahap di Notebook | Fungsi / Kelas Utama | Peran |
 |---|---|---|
 | Tahap 1 | `Gene`, `Room`, `Course`, `ProblemData`, `Individual` | Definisi model data & representasi kromosom |
-| Tahap 2 | `load_data` | Membaca & memvalidasi `jadwal_kuliah.json` |
+| Tahap 2 | `load_data` | Membaca & memvalidasi `data/jadwal_kuliah.json` |
 | Tahap 3 | `random_individual`, `init_population` | Membangkitkan populasi awal (`80` individu) |
 | Tahap 4 | `evaluate` | Menghitung `f1`, `f2`, dan `violations` |
 | Tahap 5 | `dominates` | Aturan *constraint-domination* Deb |
@@ -108,7 +108,7 @@ Pada [`nsga2_jadwal.ipynb`](file:///Users/leaves/Sandbox/nsga/nsga2_jadwal.ipynb
 
 ```mermaid
 flowchart TD
-  A["Tahap 1-2: Model Data & Baca jadwal_kuliah.json"] --> B["Tahap 3: Inisialisasi populasi P (N=80)"]
+  A["Tahap 1-2: Model Data & Baca data/jadwal_kuliah.json"] --> B["Tahap 3: Inisialisasi populasi P (N=80)"]
   B --> C["Tahap 4: Evaluasi f1, f2, dan pelanggaran"]
   C --> D["Tahap 5-7: Constraint-domination, Sort, Crowding"]
   D --> E{"Generasi < 300?"}
@@ -123,9 +123,9 @@ flowchart TD
 
 ## 4. Bagian dari Program yang Menunjukkan Tahapan di dalam NSGA-II
 
-Cuplikan kode berikut diambil langsung dari sel-sel pada [`nsga2_jadwal.ipynb`](file:///Users/leaves/Sandbox/nsga/nsga2_jadwal.ipynb) (dan identik dengan implementasi di paket `nsga2/`):
+Cuplikan kode berikut diambil langsung dari sel-sel pada notebook [`nsga2_jadwal.ipynb`](../notebooks/nsga2_jadwal.ipynb):
 
-### a. Inisialisasi Populasi — Tahap 3 (`nsga2_jadwal.ipynb` / [`nsga2/operators.py`](file:///Users/leaves/Sandbox/nsga/nsga2/operators.py#L10-L24))
+### a. Inisialisasi Populasi — Tahap 3
 
 ```python
 def random_individual(data: ProblemData, rng: random.Random) -> Individual:
@@ -137,7 +137,7 @@ def random_individual(data: ProblemData, rng: random.Random) -> Individual:
     return Individual(genes=genes)
 ```
 
-### b. Evaluasi Objektif & Pelanggaran Aturan — Tahap 4 (`nsga2_jadwal.ipynb` / [`nsga2/evaluation.py`](file:///Users/leaves/Sandbox/nsga/nsga2/evaluation.py#L10-L43))
+### b. Evaluasi Objektif & Pelanggaran Aturan — Tahap 4
 
 ```python
 preferred = data.lecturer_prefs.get(course.lecturer)
@@ -149,7 +149,7 @@ violations += sum(c - 1 for c in lecturer_slot_counts.values() if c > 1)
 violations += sum(c - 1 for c in group_slot_counts.values() if c > 1)
 ```
 
-### c. Constraint-Domination — Tahap 5 (`nsga2_jadwal.ipynb` / [`nsga2/selection.py`](file:///Users/leaves/Sandbox/nsga/nsga2/selection.py#L12-L23))
+### c. Constraint-Domination — Tahap 5
 
 ```python
 def dominates(a: Individual, b: Individual) -> bool:
@@ -165,16 +165,16 @@ def dominates(a: Individual, b: Individual) -> bool:
     return (a1 <= b1 and a2 <= b2) and (a1 < b1 or a2 < b2)
 ```
 
-### d. Fast Non-Dominated Sorting & Crowding Distance — Tahap 6–7 (`nsga2_jadwal.ipynb` / [`nsga2/selection.py`](file:///Users/leaves/Sandbox/nsga/nsga2/selection.py#L26-L93))
+### d. Fast Non-Dominated Sorting & Crowding Distance — Tahap 6–7
 - `fast_non_dominated_sort`: mengelompokkan populasi ke dalam front `F1, F2, ...` menggunakan `domination_count` dan `dominated_by`.
 - `crowding_distance`: memberi nilai `math.inf` pada kedua ujung setiap objektif dan jarak ternormalisasi `(next_val - prev_val) / span` pada elemen tengah.
 
-### e. Seleksi Tournament, Crossover, dan Mutasi — Tahap 8 (`nsga2_jadwal.ipynb` / [`nsga2/operators.py`](file:///Users/leaves/Sandbox/nsga/nsga2/operators.py#L27-L68))
+### e. Seleksi Tournament, Crossover, dan Mutasi — Tahap 8
 - `tournament_select`: memilih 2 kandidat acak lalu memenangkan kandidat dengan `rank` lebih kecil (atau `crowding` lebih besar).
 - `uniform_crossover`: menukar gen `(slot, room)` antar dua induk secara acak per mata kuliah (`pc = 0.9`).
 - `mutate`: dengan peluang `pm = 1/12` per gen, mengubah slot, ruang valid, atau menukar slot antar dua mata kuliah.
 
-### f. Seleksi Elitis `P ∪ Q` — Tahap 9 (`nsga2_jadwal.ipynb` / [`nsga2/selection.py`](file:///Users/leaves/Sandbox/nsga/nsga2/selection.py#L107-L124))
+### f. Seleksi Elitis `P ∪ Q` — Tahap 9
 
 ```python
 def select_next_generation(
