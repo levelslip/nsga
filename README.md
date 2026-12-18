@@ -46,6 +46,7 @@ python3.12 -m pip install -r requirements.txt
 │   └── tugas-1/
 │       ├── hasil_pareto.json
 │       └── laporan.md
+├── CONTRIBUTING.md
 ├── README.md
 └── requirements.txt
 ```
@@ -61,16 +62,16 @@ Buka salah satu notebook di JupyterLab atau VS Code, pilih kernel **Python 3.12+
 
 ## Tim & Pembagian Kontribusi (Tugas 2 / UAS)
 
+Penulisan laporan akhir dan pemaparan video dikerjakan secara kolaboratif oleh seluruh anggota sesuai bagian masing-masing.
+
 | Nama | NIM | Area Tanggung Jawab (Kode, Laporan & Video) |
 | --- | --- | --- |
-| Sulthon Aqthoris Sama' | 23106050082 | Arsitektur inti Memetic NSGA-II (LTH), model data & aturan khusus, pengelolaan repositori dan peninjauan *Pull Request*; pemaparan masalah, representasi gen, & kendala. |
-| Akmal Goldi Bazarghan | 23106050028 | Integrasi notebook Tugas 2, visualisasi tabel jadwal `Slot × Ruang`, & validasi otomatis kepatuhan kendala; pemaparan hasil jadwal & verifikasi solusi. |
-| M. Alan Daulay | 23106050016 | Pengujian akhir keluaran Pareto (`reports/tugas-2/`), dokumentasi repositori, kompilasi laporan & video penjelasan; pemaparan kompromi tujuan (*trade-off*) & kesimpulan. |
-| Mulya Adi Putra | 23106050039 | Penyempurnaan *Local Search Repair* (LTH) & evaluasi komparatif (NSGA-II vs Memetic LTH, uji berbagai *seed*); pemaparan mekanisme LTH & perbandingan performa. |
-| Galih Fathurahman Ardiansyah | 23106050057 | Kompatibilitas kode, mekanisme seleksi NSGA-II, & analisis *Heuristic Crossover*; pemaparan seleksi Pareto & proses crossover. |
+| Sulthon Aqthoris Sama' | 23106050082 | Arsitektur inti Memetic NSGA-II (LTH), model data & aturan khusus, pengelolaan repositori dan peninjauan *Pull Request*; penyusunan & pemaparan masalah, representasi gen, serta kendala. |
+| Galih Fathurahman Ardiansyah | 23106050057 | Kompatibilitas kode, mekanisme seleksi NSGA-II, & analisis *Heuristic Crossover*; penyusunan & pemaparan seleksi Pareto serta proses crossover. |
+| Mulya Adi Putra | 23106050039 | Penyempurnaan *Local Search Repair* (LTH) & evaluasi komparatif (NSGA-II vs Memetic LTH, uji berbagai *seed*); penyusunan & pemaparan mekanisme LTH serta perbandingan performa. |
+| Akmal Goldi Bazarghan | 23106050028 | Integrasi notebook Tugas 2, visualisasi tabel jadwal `Slot × Ruang`, & validasi otomatis kepatuhan kendala; penyusunan & pemaparan hasil jadwal serta verifikasi solusi. |
+| M. Alan Daulay | 23106050016 | Pengujian akhir keluaran Pareto (`reports/tugas-2/`), pembaruan tautan akhir dokumentasi; penyusunan & pemaparan analisis kompromi tujuan (*trade-off*) serta kesimpulan. |
 
-## Panduan Kontribusi
+## Kontribusi
 
-1. Buat *branch* fitur baru dari `main` terbaru (`git pull origin main` lalu `git checkout -b feat/<nama-fitur>`), kemudian ajukan *Pull Request* ke `main`.
-2. Untuk perubahan pada berkas `.ipynb`, jalankan **Clear All Outputs** (bersihkan keluaran sel) sebelum melakukan `commit` agar struktur JSON notebook tidak konflik saat penggabungan.
-3. Lakukan penggabungan (*merge*) *Pull Request* yang menyentuh berkas `.ipynb` secara berurutan dengan terlebih dahulu menarik pembaruan terbaru dari `main`.
+Panduan alur kerja *branch*, aturan penyuntingan berkas `.ipynb`, dan ketentuan *Pull Request* tercantum pada [`CONTRIBUTING.md`](CONTRIBUTING.md).
