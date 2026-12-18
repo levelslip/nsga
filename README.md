@@ -46,6 +46,7 @@ python3.12 -m pip install -r requirements.txt
 │   └── tugas-1/
 │       ├── hasil_pareto.json
 │       └── laporan.md
+├── CONTRIBUTING.md
 ├── README.md
 └── requirements.txt
 ```
@@ -71,8 +72,6 @@ Penulisan laporan akhir dan pemaparan video dikerjakan secara kolaboratif oleh s
 | Akmal Goldi Bazarghan | 23106050028 | Integrasi notebook Tugas 2, visualisasi tabel jadwal `Slot × Ruang`, & validasi otomatis kepatuhan kendala; penyusunan & pemaparan hasil jadwal serta verifikasi solusi. |
 | M. Alan Daulay | 23106050016 | Pengujian akhir keluaran Pareto (`reports/tugas-2/`), pembaruan tautan akhir dokumentasi; penyusunan & pemaparan analisis kompromi tujuan (*trade-off*) serta kesimpulan. |
 
-## Panduan Kontribusi
+## Kontribusi
 
-1. Buat *branch* fitur baru dari `main` terbaru (`git pull origin main` lalu `git checkout -b feat/<nama-fitur>`), kemudian ajukan *Pull Request* ke `main`.
-2. Untuk perubahan pada berkas `.ipynb`, jalankan **Clear All Outputs** (bersihkan keluaran sel) sebelum melakukan `commit` agar struktur JSON notebook tidak konflik saat penggabungan.
-3. Lakukan penggabungan (*merge*) *Pull Request* yang menyentuh berkas `.ipynb` secara berurutan dengan terlebih dahulu menarik pembaruan terbaru dari `main`.
+Panduan alur kerja *branch*, aturan penyuntingan berkas `.ipynb`, dan ketentuan *Pull Request* tercantum pada [`CONTRIBUTING.md`](CONTRIBUTING.md).
