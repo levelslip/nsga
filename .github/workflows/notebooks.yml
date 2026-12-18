@@ -33,13 +33,27 @@ jobs:
                 pull_number: context.issue.number
               }
             );
-            const docsOnly = commits.length > 0 && commits.every(({ commit }) => {
+            const files = await github.paginate(
+              github.rest.pulls.listFiles,
+              {
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                pull_number: context.issue.number
+              }
+            );
+            const docsCommitsOnly = commits.length > 0 && commits.every(({ commit }) => {
               const subject = commit.message.split('\n', 1)[0];
               return /^docs(?:\([^)]+\))?:/.test(subject);
             });
+            const docsFilesOnly = files.length > 0 && files.every(({ filename }) =>
+              filename === 'README.md' ||
+              filename === 'CONTRIBUTING.md' ||
+              filename.startsWith('reports/')
+            );
+            const docsOnly = docsCommitsOnly && docsFilesOnly;
             core.setOutput('run_notebooks', String(!docsOnly));
             if (docsOnly) {
-              core.info('Semua commit memakai prefix docs:; eksekusi notebook dilewati.');
+              core.info('Semua commit bertipe docs: dan berkas yang berubah hanya dokumentasi/laporan; notebook dilewati.');
             }
 
   notebooks:
