@@ -1,0 +1,84 @@
+name: Notebook CI
+
+on:
+  pull_request:
+    branches:
+      - main
+    types:
+      - opened
+      - synchronize
+      - reopened
+      - ready_for_review
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  docs:
+    name: Check commit types
+    runs-on: ubuntu-latest
+    outputs:
+      run_notebooks: ${{ steps.classify.outputs.run_notebooks }}
+    steps:
+      - id: classify
+        uses: actions/github-script@v9
+        with:
+          script: |
+            const commits = await github.paginate(
+              github.rest.pulls.listCommits,
+              {
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                pull_number: context.issue.number
+              }
+            );
+            const files = await github.paginate(
+              github.rest.pulls.listFiles,
+              {
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                pull_number: context.issue.number
+              }
+            );
+            const docsCommitsOnly = commits.length > 0 && commits.every(({ commit }) => {
+              const subject = commit.message.split('\n', 1)[0];
+              return /^docs(?:\([^)]+\))?:/.test(subject);
+            });
+            const docsFilesOnly = files.length > 0 && files.every(({ filename }) =>
+              filename === 'README.md' ||
+              filename === 'CONTRIBUTING.md' ||
+              filename.startsWith('reports/')
+            );
+            const docsOnly = docsCommitsOnly && docsFilesOnly;
+            core.setOutput('run_notebooks', String(!docsOnly));
+            if (docsOnly) {
+              core.info('Semua commit bertipe docs: dan berkas yang berubah hanya dokumentasi/laporan; notebook dilewati.');
+            }
+
+  notebooks:
+    name: Execute notebooks
+    needs: docs
+    if: needs.docs.outputs.run_notebooks == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12.16"
+      - name: Install notebook dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Execute both notebooks
+        run: |
+          mkdir -p "$RUNNER_TEMP/notebooks"
+          cp notebooks/nsga2_jadwal.ipynb .ci-nsga2_jadwal.ipynb
+          cp notebooks/tugas-2_memetic_algorithm.ipynb .ci-tugas-2_memetic_algorithm.ipynb
+          jupyter nbconvert --to notebook --execute \
+            --ExecutePreprocessor.timeout=1200 \
+            --output-dir "$RUNNER_TEMP/notebooks" \
+            .ci-nsga2_jadwal.ipynb
+          jupyter nbconvert --to notebook --execute \
+            --ExecutePreprocessor.timeout=1200 \
+            --output-dir "$RUNNER_TEMP/notebooks" \
+            .ci-tugas-2_memetic_algorithm.ipynb
