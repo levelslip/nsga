@@ -22,7 +22,7 @@ jobs:
       run_notebooks: ${{ steps.classify.outputs.run_notebooks }}
     steps:
       - id: classify
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const commits = await github.paginate(
