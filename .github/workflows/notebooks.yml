@@ -73,7 +73,7 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/notebooks"
           cp notebooks/nsga2_jadwal.ipynb .ci-nsga2_jadwal.ipynb
-          cp notebooks/tugas-2_memetic_algorithm.ipynb .ci-tugas-2_memetic_algorithm.ipynb
+          cp notebooks/uas_memetic_algorithm.ipynb .ci-uas_memetic_algorithm.ipynb
           jupyter nbconvert --to notebook --execute \
             --ExecutePreprocessor.timeout=1200 \
             --output-dir "$RUNNER_TEMP/notebooks" \
@@ -81,4 +81,4 @@ jobs:
           jupyter nbconvert --to notebook --execute \
             --ExecutePreprocessor.timeout=1200 \
             --output-dir "$RUNNER_TEMP/notebooks" \
-            .ci-tugas-2_memetic_algorithm.ipynb
+            .ci-uas_memetic_algorithm.ipynb
