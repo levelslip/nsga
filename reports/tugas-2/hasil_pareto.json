@@ -1,0 +1,719 @@
+{
+  "algorithm": "Memetic NSGA-II (LTH)",
+  "seed": 42,
+  "population_size": 80,
+  "generations": 300,
+  "crossover_rate": 0.9,
+  "mutation_rate": 0.08333333333333333,
+  "special_constraints": [
+    "Algoritma wajib pada slot 0",
+    "Dosen Budi hanya mengajar di ruang lab"
+  ],
+  "pareto_solutions": [
+    {
+      "objectives": {
+        "f1_preference_penalty": 0,
+        "f2_wasted_seats": 218
+      },
+      "hard_constraint_violations": 0,
+      "schedule": [
+        {
+          "course": "Algoritma",
+          "lecturer": "Ari",
+          "student_group": "TI-1A",
+          "slot_index": 0,
+          "slot": "Senin 08.00-10.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 38,
+          "room_capacity": 40
+        },
+        {
+          "course": "Basis Data",
+          "lecturer": "Budi",
+          "student_group": "TI-1A",
+          "slot_index": 3,
+          "slot": "Selasa 10.00-12.00",
+          "room": "Lab A",
+          "room_type": "lab",
+          "students": 32,
+          "room_capacity": 36
+        },
+        {
+          "course": "Matematika Diskrit",
+          "lecturer": "Citra",
+          "student_group": "TI-1A",
+          "slot_index": 2,
+          "slot": "Selasa 08.00-10.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 38,
+          "room_capacity": 40
+        },
+        {
+          "course": "Bahasa Inggris",
+          "lecturer": "Gina",
+          "student_group": "TI-1A",
+          "slot_index": 1,
+          "slot": "Senin 10.00-12.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 38,
+          "room_capacity": 40
+        },
+        {
+          "course": "Jaringan Komputer",
+          "lecturer": "Dedi",
+          "student_group": "TI-2A",
+          "slot_index": 2,
+          "slot": "Selasa 08.00-10.00",
+          "room": "Lab B",
+          "room_type": "lab",
+          "students": 30,
+          "room_capacity": 30
+        },
+        {
+          "course": "Sistem Operasi",
+          "lecturer": "Ari",
+          "student_group": "TI-2A",
+          "slot_index": 3,
+          "slot": "Selasa 10.00-12.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 34,
+          "room_capacity": 40
+        },
+        {
+          "course": "Statistika",
+          "lecturer": "Citra",
+          "student_group": "TI-2A",
+          "slot_index": 1,
+          "slot": "Senin 10.00-12.00",
+          "room": "Aula",
+          "room_type": "teori",
+          "students": 34,
+          "room_capacity": 80
+        },
+        {
+          "course": "Kewirausahaan",
+          "lecturer": "Fajar",
+          "student_group": "TI-2A",
+          "slot_index": 0,
+          "slot": "Senin 08.00-10.00",
+          "room": "Aula",
+          "room_type": "teori",
+          "students": 34,
+          "room_capacity": 80
+        },
+        {
+          "course": "Rekayasa Perangkat Lunak",
+          "lecturer": "Eka",
+          "student_group": "TI-3A",
+          "slot_index": 3,
+          "slot": "Selasa 10.00-12.00",
+          "room": "Aula",
+          "room_type": "teori",
+          "students": 28,
+          "room_capacity": 80
+        },
+        {
+          "course": "Kecerdasan Buatan",
+          "lecturer": "Budi",
+          "student_group": "TI-3A",
+          "slot_index": 0,
+          "slot": "Senin 08.00-10.00",
+          "room": "Lab B",
+          "room_type": "lab",
+          "students": 28,
+          "room_capacity": 30
+        },
+        {
+          "course": "Etika Profesi",
+          "lecturer": "Fajar",
+          "student_group": "TI-3A",
+          "slot_index": 2,
+          "slot": "Selasa 08.00-10.00",
+          "room": "Aula",
+          "room_type": "teori",
+          "students": 28,
+          "room_capacity": 80
+        },
+        {
+          "course": "Cloud Computing",
+          "lecturer": "Dedi",
+          "student_group": "TI-3A",
+          "slot_index": 1,
+          "slot": "Senin 10.00-12.00",
+          "room": "Lab B",
+          "room_type": "lab",
+          "students": 26,
+          "room_capacity": 30
+        }
+      ]
+    },
+    {
+      "objectives": {
+        "f1_preference_penalty": 1,
+        "f2_wasted_seats": 178
+      },
+      "hard_constraint_violations": 0,
+      "schedule": [
+        {
+          "course": "Algoritma",
+          "lecturer": "Ari",
+          "student_group": "TI-1A",
+          "slot_index": 0,
+          "slot": "Senin 08.00-10.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 38,
+          "room_capacity": 40
+        },
+        {
+          "course": "Basis Data",
+          "lecturer": "Budi",
+          "student_group": "TI-1A",
+          "slot_index": 3,
+          "slot": "Selasa 10.00-12.00",
+          "room": "Lab A",
+          "room_type": "lab",
+          "students": 32,
+          "room_capacity": 36
+        },
+        {
+          "course": "Matematika Diskrit",
+          "lecturer": "Citra",
+          "student_group": "TI-1A",
+          "slot_index": 2,
+          "slot": "Selasa 08.00-10.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 38,
+          "room_capacity": 40
+        },
+        {
+          "course": "Bahasa Inggris",
+          "lecturer": "Gina",
+          "student_group": "TI-1A",
+          "slot_index": 1,
+          "slot": "Senin 10.00-12.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 38,
+          "room_capacity": 40
+        },
+        {
+          "course": "Jaringan Komputer",
+          "lecturer": "Dedi",
+          "student_group": "TI-2A",
+          "slot_index": 2,
+          "slot": "Selasa 08.00-10.00",
+          "room": "Lab B",
+          "room_type": "lab",
+          "students": 30,
+          "room_capacity": 30
+        },
+        {
+          "course": "Sistem Operasi",
+          "lecturer": "Ari",
+          "student_group": "TI-2A",
+          "slot_index": 3,
+          "slot": "Selasa 10.00-12.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 34,
+          "room_capacity": 40
+        },
+        {
+          "course": "Statistika",
+          "lecturer": "Citra",
+          "student_group": "TI-2A",
+          "slot_index": 7,
+          "slot": "Kamis 10.00-12.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 34,
+          "room_capacity": 40
+        },
+        {
+          "course": "Kewirausahaan",
+          "lecturer": "Fajar",
+          "student_group": "TI-2A",
+          "slot_index": 0,
+          "slot": "Senin 08.00-10.00",
+          "room": "Aula",
+          "room_type": "teori",
+          "students": 34,
+          "room_capacity": 80
+        },
+        {
+          "course": "Rekayasa Perangkat Lunak",
+          "lecturer": "Eka",
+          "student_group": "TI-3A",
+          "slot_index": 3,
+          "slot": "Selasa 10.00-12.00",
+          "room": "Aula",
+          "room_type": "teori",
+          "students": 28,
+          "room_capacity": 80
+        },
+        {
+          "course": "Kecerdasan Buatan",
+          "lecturer": "Budi",
+          "student_group": "TI-3A",
+          "slot_index": 0,
+          "slot": "Senin 08.00-10.00",
+          "room": "Lab B",
+          "room_type": "lab",
+          "students": 28,
+          "room_capacity": 30
+        },
+        {
+          "course": "Etika Profesi",
+          "lecturer": "Fajar",
+          "student_group": "TI-3A",
+          "slot_index": 2,
+          "slot": "Selasa 08.00-10.00",
+          "room": "Aula",
+          "room_type": "teori",
+          "students": 28,
+          "room_capacity": 80
+        },
+        {
+          "course": "Cloud Computing",
+          "lecturer": "Dedi",
+          "student_group": "TI-3A",
+          "slot_index": 1,
+          "slot": "Senin 10.00-12.00",
+          "room": "Lab B",
+          "room_type": "lab",
+          "students": 26,
+          "room_capacity": 30
+        }
+      ]
+    },
+    {
+      "objectives": {
+        "f1_preference_penalty": 2,
+        "f2_wasted_seats": 138
+      },
+      "hard_constraint_violations": 0,
+      "schedule": [
+        {
+          "course": "Algoritma",
+          "lecturer": "Ari",
+          "student_group": "TI-1A",
+          "slot_index": 0,
+          "slot": "Senin 08.00-10.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 38,
+          "room_capacity": 40
+        },
+        {
+          "course": "Basis Data",
+          "lecturer": "Budi",
+          "student_group": "TI-1A",
+          "slot_index": 3,
+          "slot": "Selasa 10.00-12.00",
+          "room": "Lab A",
+          "room_type": "lab",
+          "students": 32,
+          "room_capacity": 36
+        },
+        {
+          "course": "Matematika Diskrit",
+          "lecturer": "Citra",
+          "student_group": "TI-1A",
+          "slot_index": 5,
+          "slot": "Rabu 10.00-12.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 38,
+          "room_capacity": 40
+        },
+        {
+          "course": "Bahasa Inggris",
+          "lecturer": "Gina",
+          "student_group": "TI-1A",
+          "slot_index": 6,
+          "slot": "Kamis 08.00-10.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 38,
+          "room_capacity": 40
+        },
+        {
+          "course": "Jaringan Komputer",
+          "lecturer": "Dedi",
+          "student_group": "TI-2A",
+          "slot_index": 1,
+          "slot": "Senin 10.00-12.00",
+          "room": "Lab B",
+          "room_type": "lab",
+          "students": 30,
+          "room_capacity": 30
+        },
+        {
+          "course": "Sistem Operasi",
+          "lecturer": "Ari",
+          "student_group": "TI-2A",
+          "slot_index": 2,
+          "slot": "Selasa 08.00-10.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 34,
+          "room_capacity": 40
+        },
+        {
+          "course": "Statistika",
+          "lecturer": "Citra",
+          "student_group": "TI-2A",
+          "slot_index": 3,
+          "slot": "Selasa 10.00-12.00",
+          "room": "Aula",
+          "room_type": "teori",
+          "students": 34,
+          "room_capacity": 80
+        },
+        {
+          "course": "Kewirausahaan",
+          "lecturer": "Fajar",
+          "student_group": "TI-2A",
+          "slot_index": 0,
+          "slot": "Senin 08.00-10.00",
+          "room": "Aula",
+          "room_type": "teori",
+          "students": 34,
+          "room_capacity": 80
+        },
+        {
+          "course": "Rekayasa Perangkat Lunak",
+          "lecturer": "Eka",
+          "student_group": "TI-3A",
+          "slot_index": 1,
+          "slot": "Senin 10.00-12.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 28,
+          "room_capacity": 40
+        },
+        {
+          "course": "Kecerdasan Buatan",
+          "lecturer": "Budi",
+          "student_group": "TI-3A",
+          "slot_index": 2,
+          "slot": "Selasa 08.00-10.00",
+          "room": "Lab B",
+          "room_type": "lab",
+          "students": 28,
+          "room_capacity": 30
+        },
+        {
+          "course": "Etika Profesi",
+          "lecturer": "Fajar",
+          "student_group": "TI-3A",
+          "slot_index": 3,
+          "slot": "Selasa 10.00-12.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 28,
+          "room_capacity": 40
+        },
+        {
+          "course": "Cloud Computing",
+          "lecturer": "Dedi",
+          "student_group": "TI-3A",
+          "slot_index": 0,
+          "slot": "Senin 08.00-10.00",
+          "room": "Lab B",
+          "room_type": "lab",
+          "students": 26,
+          "room_capacity": 30
+        }
+      ]
+    },
+    {
+      "objectives": {
+        "f1_preference_penalty": 3,
+        "f2_wasted_seats": 98
+      },
+      "hard_constraint_violations": 0,
+      "schedule": [
+        {
+          "course": "Algoritma",
+          "lecturer": "Ari",
+          "student_group": "TI-1A",
+          "slot_index": 0,
+          "slot": "Senin 08.00-10.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 38,
+          "room_capacity": 40
+        },
+        {
+          "course": "Basis Data",
+          "lecturer": "Budi",
+          "student_group": "TI-1A",
+          "slot_index": 2,
+          "slot": "Selasa 08.00-10.00",
+          "room": "Lab A",
+          "room_type": "lab",
+          "students": 32,
+          "room_capacity": 36
+        },
+        {
+          "course": "Matematika Diskrit",
+          "lecturer": "Citra",
+          "student_group": "TI-1A",
+          "slot_index": 3,
+          "slot": "Selasa 10.00-12.00",
+          "room": "Aula",
+          "room_type": "teori",
+          "students": 38,
+          "room_capacity": 80
+        },
+        {
+          "course": "Bahasa Inggris",
+          "lecturer": "Gina",
+          "student_group": "TI-1A",
+          "slot_index": 4,
+          "slot": "Rabu 08.00-10.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 38,
+          "room_capacity": 40
+        },
+        {
+          "course": "Jaringan Komputer",
+          "lecturer": "Dedi",
+          "student_group": "TI-2A",
+          "slot_index": 3,
+          "slot": "Selasa 10.00-12.00",
+          "room": "Lab B",
+          "room_type": "lab",
+          "students": 30,
+          "room_capacity": 30
+        },
+        {
+          "course": "Sistem Operasi",
+          "lecturer": "Ari",
+          "student_group": "TI-2A",
+          "slot_index": 1,
+          "slot": "Senin 10.00-12.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 34,
+          "room_capacity": 40
+        },
+        {
+          "course": "Statistika",
+          "lecturer": "Citra",
+          "student_group": "TI-2A",
+          "slot_index": 5,
+          "slot": "Rabu 10.00-12.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 34,
+          "room_capacity": 40
+        },
+        {
+          "course": "Kewirausahaan",
+          "lecturer": "Fajar",
+          "student_group": "TI-2A",
+          "slot_index": 2,
+          "slot": "Selasa 08.00-10.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 34,
+          "room_capacity": 40
+        },
+        {
+          "course": "Rekayasa Perangkat Lunak",
+          "lecturer": "Eka",
+          "student_group": "TI-3A",
+          "slot_index": 6,
+          "slot": "Kamis 08.00-10.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 28,
+          "room_capacity": 40
+        },
+        {
+          "course": "Kecerdasan Buatan",
+          "lecturer": "Budi",
+          "student_group": "TI-3A",
+          "slot_index": 0,
+          "slot": "Senin 08.00-10.00",
+          "room": "Lab B",
+          "room_type": "lab",
+          "students": 28,
+          "room_capacity": 30
+        },
+        {
+          "course": "Etika Profesi",
+          "lecturer": "Fajar",
+          "student_group": "TI-3A",
+          "slot_index": 3,
+          "slot": "Selasa 10.00-12.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 28,
+          "room_capacity": 40
+        },
+        {
+          "course": "Cloud Computing",
+          "lecturer": "Dedi",
+          "student_group": "TI-3A",
+          "slot_index": 2,
+          "slot": "Selasa 08.00-10.00",
+          "room": "Lab B",
+          "room_type": "lab",
+          "students": 26,
+          "room_capacity": 30
+        }
+      ]
+    },
+    {
+      "objectives": {
+        "f1_preference_penalty": 4,
+        "f2_wasted_seats": 58
+      },
+      "hard_constraint_violations": 0,
+      "schedule": [
+        {
+          "course": "Algoritma",
+          "lecturer": "Ari",
+          "student_group": "TI-1A",
+          "slot_index": 0,
+          "slot": "Senin 08.00-10.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 38,
+          "room_capacity": 40
+        },
+        {
+          "course": "Basis Data",
+          "lecturer": "Budi",
+          "student_group": "TI-1A",
+          "slot_index": 1,
+          "slot": "Senin 10.00-12.00",
+          "room": "Lab A",
+          "room_type": "lab",
+          "students": 32,
+          "room_capacity": 36
+        },
+        {
+          "course": "Matematika Diskrit",
+          "lecturer": "Citra",
+          "student_group": "TI-1A",
+          "slot_index": 5,
+          "slot": "Rabu 10.00-12.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 38,
+          "room_capacity": 40
+        },
+        {
+          "course": "Bahasa Inggris",
+          "lecturer": "Gina",
+          "student_group": "TI-1A",
+          "slot_index": 6,
+          "slot": "Kamis 08.00-10.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 38,
+          "room_capacity": 40
+        },
+        {
+          "course": "Jaringan Komputer",
+          "lecturer": "Dedi",
+          "student_group": "TI-2A",
+          "slot_index": 1,
+          "slot": "Senin 10.00-12.00",
+          "room": "Lab B",
+          "room_type": "lab",
+          "students": 30,
+          "room_capacity": 30
+        },
+        {
+          "course": "Sistem Operasi",
+          "lecturer": "Ari",
+          "student_group": "TI-2A",
+          "slot_index": 4,
+          "slot": "Rabu 08.00-10.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 34,
+          "room_capacity": 40
+        },
+        {
+          "course": "Statistika",
+          "lecturer": "Citra",
+          "student_group": "TI-2A",
+          "slot_index": 7,
+          "slot": "Kamis 10.00-12.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 34,
+          "room_capacity": 40
+        },
+        {
+          "course": "Kewirausahaan",
+          "lecturer": "Fajar",
+          "student_group": "TI-2A",
+          "slot_index": 3,
+          "slot": "Selasa 10.00-12.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 34,
+          "room_capacity": 40
+        },
+        {
+          "course": "Rekayasa Perangkat Lunak",
+          "lecturer": "Eka",
+          "student_group": "TI-3A",
+          "slot_index": 2,
+          "slot": "Selasa 08.00-10.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 28,
+          "room_capacity": 40
+        },
+        {
+          "course": "Kecerdasan Buatan",
+          "lecturer": "Budi",
+          "student_group": "TI-3A",
+          "slot_index": 0,
+          "slot": "Senin 08.00-10.00",
+          "room": "Lab B",
+          "room_type": "lab",
+          "students": 28,
+          "room_capacity": 30
+        },
+        {
+          "course": "Etika Profesi",
+          "lecturer": "Fajar",
+          "student_group": "TI-3A",
+          "slot_index": 1,
+          "slot": "Senin 10.00-12.00",
+          "room": "Ruang 101",
+          "room_type": "teori",
+          "students": 28,
+          "room_capacity": 40
+        },
+        {
+          "course": "Cloud Computing",
+          "lecturer": "Dedi",
+          "student_group": "TI-3A",
+          "slot_index": 3,
+          "slot": "Selasa 10.00-12.00",
+          "room": "Lab B",
+          "room_type": "lab",
+          "students": 26,
+          "room_capacity": 30
+        }
+      ]
+    }
+  ]
+}
