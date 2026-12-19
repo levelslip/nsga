@@ -70,7 +70,7 @@ Penulisan laporan akhir dan pemaparan video dikerjakan secara kolaboratif oleh s
 | Galih Fathurahman Ardiansyah | [@galihhh12](https://github.com/galihhh12) | 23106050057 | Kompatibilitas kode, mekanisme seleksi NSGA-II, & analisis *Heuristic Crossover*; penyusunan & pemaparan seleksi Pareto serta proses crossover. |
 | Mulya Adi Putra | [@emulyau](https://github.com/emulyau) | 23106050039 | Penyempurnaan *Local Search Repair* (LTH) & evaluasi komparatif (NSGA-II vs Memetic LTH, uji berbagai *seed*); penyusunan & pemaparan mekanisme LTH serta perbandingan performa. |
 | Akmal Goldi Bazarghan | [@akmalgoldi](https://github.com/akmalgoldi) | 23106050028 | Integrasi notebook Tugas 2, visualisasi tabel jadwal `Slot × Ruang`, & validasi otomatis kepatuhan kendala; penyusunan & pemaparan hasil jadwal serta verifikasi solusi. |
-| M. Alan Daulay | - | 23106050016 | Pengujian akhir keluaran Pareto (`reports/tugas-2/`), pembaruan tautan akhir dokumentasi; penyusunan & pemaparan analisis kompromi tujuan (*trade-off*) serta kesimpulan. |
+| M. Alan Daulay | [@alandaulay](https://github.com/alandaulay) | 23106050016 | Pengujian akhir keluaran Pareto (`reports/tugas-2/`), pembaruan tautan akhir dokumentasi; penyusunan & pemaparan analisis kompromi tujuan (*trade-off*) serta kesimpulan. |
 
 ## Kontribusi
 
