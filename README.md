@@ -21,7 +21,7 @@ Untuk Tugas 2, pendekatan **LTH** memadukan **Heuristic Crossover** dan **Local 
 ## Prasyarat & Lingkungan
 
 - **Python 3.12+** — seluruh algoritma inti hanya menggunakan **pustaka standar Python** (tanpa dependensi eksternal).
-- Paket pada [`requirements.txt`](requirements.txt) (`jupyterlab`, `ipykernel`) hanya digunakan untuk menjalankan antarmuka Jupyter Notebook.
+- Paket pada [`requirements.txt`](requirements.txt) (`jupyterlab`, `ipykernel`, `nbconvert`) hanya digunakan untuk menjalankan dan menguji antarmuka Jupyter Notebook.
 
 Pasang dependensi antarmuka notebook di dalam lingkungan virtual:
 
@@ -41,7 +41,6 @@ python3.12 -m pip install -r requirements.txt
 │   └── jadwal_kuliah.json
 ├── notebooks/
 │   ├── nsga2_jadwal.ipynb
-│   ├── tugas-2_memetic_algorithm.ipynb
 │   └── uas_memetic_algorithm.ipynb
 ├── reports/
 │   ├── tugas-1/
@@ -49,7 +48,8 @@ python3.12 -m pip install -r requirements.txt
 │   │   └── laporan.md
 │   └── tugas-2/
 │       ├── analisis_tradeoff_kesimpulan.md
-│       └── hasil_pareto.json
+│       ├── hasil_pareto.json
+│       └── laporan_uas_memetic_algorithm.pdf
 ├── CONTRIBUTING.md
 ├── README.md
 └── requirements.txt
@@ -62,7 +62,7 @@ Laporan dan keluaran setiap tugas dikelompokkan di dalam `reports/`. Direktori [
 Buka salah satu notebook di JupyterLab atau VS Code, pilih kernel **Python 3.12+**, lalu jalankan seluruh sel dari atas ke bawah dengan direktori kerja di folder utama (*root*) repositori agar jalur [`data/jadwal_kuliah.json`](data/jadwal_kuliah.json) terbaca dengan benar.
 
 - **Tugas 1 — NSGA-II (Acuan Dasar / Arsip):** [`notebooks/nsga2_jadwal.ipynb`](notebooks/nsga2_jadwal.ipynb). Keluaran Pareto disimpan ke [`reports/tugas-1/hasil_pareto.json`](reports/tugas-1/hasil_pareto.json) dan laporan pada [`reports/tugas-1/laporan.md`](reports/tugas-1/laporan.md).
-- **Tugas 2 — Memetic Algorithm LTH (UAS / CPMK Akhir):** [`notebooks/uas_memetic_algorithm.ipynb`](notebooks/uas_memetic_algorithm.ipynb) (dengan acuan awal pada [`notebooks/tugas-2_memetic_algorithm.ipynb`](notebooks/tugas-2_memetic_algorithm.ipynb)). Keluaran Pareto tersimpan dan terverifikasi pada [`reports/tugas-2/hasil_pareto.json`](reports/tugas-2/hasil_pareto.json), disertai laporan pengujian akhir, analisis *trade-off*, dan kesimpulan pada [`reports/tugas-2/analisis_tradeoff_kesimpulan.md`](reports/tugas-2/analisis_tradeoff_kesimpulan.md).
+- **Tugas 2 — Memetic Algorithm LTH (UAS / CPMK Akhir):** [`notebooks/uas_memetic_algorithm.ipynb`](notebooks/uas_memetic_algorithm.ipynb). Keluaran Pareto tersimpan dan terverifikasi pada [`reports/tugas-2/hasil_pareto.json`](reports/tugas-2/hasil_pareto.json), disertai analisis *trade-off* dan kesimpulan pada [`reports/tugas-2/analisis_tradeoff_kesimpulan.md`](reports/tugas-2/analisis_tradeoff_kesimpulan.md), serta laporan akhir UAS pada [`reports/tugas-2/laporan_uas_memetic_algorithm.pdf`](reports/tugas-2/laporan_uas_memetic_algorithm.pdf).
 
 ## Tim & Pembagian Kontribusi (Tugas 2 / UAS)
 
