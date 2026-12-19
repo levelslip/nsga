@@ -64,13 +64,13 @@ Buka salah satu notebook di JupyterLab atau VS Code, pilih kernel **Python 3.12+
 
 Penulisan laporan akhir dan pemaparan video dikerjakan secara kolaboratif oleh seluruh anggota sesuai bagian masing-masing.
 
-| Nama | NIM | Area Tanggung Jawab (Kode, Laporan & Video) |
-| --- | --- | --- |
-| Sulthon Aqthoris Sama' | 23106050082 | Arsitektur inti Memetic NSGA-II (LTH), model data & aturan khusus, pengelolaan repositori dan peninjauan *Pull Request*; penyusunan & pemaparan masalah, representasi gen, serta kendala. |
-| Galih Fathurahman Ardiansyah | 23106050057 | Kompatibilitas kode, mekanisme seleksi NSGA-II, & analisis *Heuristic Crossover*; penyusunan & pemaparan seleksi Pareto serta proses crossover. |
-| Mulya Adi Putra | 23106050039 | Penyempurnaan *Local Search Repair* (LTH) & evaluasi komparatif (NSGA-II vs Memetic LTH, uji berbagai *seed*); penyusunan & pemaparan mekanisme LTH serta perbandingan performa. |
-| Akmal Goldi Bazarghan | 23106050028 | Integrasi notebook Tugas 2, visualisasi tabel jadwal `Slot × Ruang`, & validasi otomatis kepatuhan kendala; penyusunan & pemaparan hasil jadwal serta verifikasi solusi. |
-| M. Alan Daulay | 23106050016 | Pengujian akhir keluaran Pareto (`reports/tugas-2/`), pembaruan tautan akhir dokumentasi; penyusunan & pemaparan analisis kompromi tujuan (*trade-off*) serta kesimpulan. |
+| Nama | GitHub | NIM | Area Tanggung Jawab (Kode, Laporan & Video) |
+| --- | --- | --- | --- |
+| Sulthon Aqthoris Sama' | [@levelslip](https://github.com/levelslip) | 23106050082 | Arsitektur inti Memetic NSGA-II (LTH), model data & aturan khusus, pengelolaan repositori dan peninjauan *Pull Request*; penyusunan & pemaparan masalah, representasi gen, serta kendala. |
+| Galih Fathurahman Ardiansyah | [@galihhh12](https://github.com/galihhh12) | 23106050057 | Kompatibilitas kode, mekanisme seleksi NSGA-II, & analisis *Heuristic Crossover*; penyusunan & pemaparan seleksi Pareto serta proses crossover. |
+| Mulya Adi Putra | [@emulyau](https://github.com/emulyau) | 23106050039 | Penyempurnaan *Local Search Repair* (LTH) & evaluasi komparatif (NSGA-II vs Memetic LTH, uji berbagai *seed*); penyusunan & pemaparan mekanisme LTH serta perbandingan performa. |
+| Akmal Goldi Bazarghan | [@akmalgoldi](https://github.com/akmalgoldi) | 23106050028 | Integrasi notebook Tugas 2, visualisasi tabel jadwal `Slot × Ruang`, & validasi otomatis kepatuhan kendala; penyusunan & pemaparan hasil jadwal serta verifikasi solusi. |
+| M. Alan Daulay | - | 23106050016 | Pengujian akhir keluaran Pareto (`reports/tugas-2/`), pembaruan tautan akhir dokumentasi; penyusunan & pemaparan analisis kompromi tujuan (*trade-off*) serta kesimpulan. |
 
 ## Kontribusi
 
